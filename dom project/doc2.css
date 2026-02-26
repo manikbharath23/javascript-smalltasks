@@ -1,0 +1,27 @@
+
+#nav1{
+display: flex;
+align-items: center;
+margin-bottom: 20px;
+justify-content: space-around;
+background-color: black;
+color: aqua;
+}
+
+#li2{
+    display: flex;
+    gap: 20px;
+}
+
+.s1{
+   /*border: 2px solid red;*/
+   height: 90vh;
+   background-image: url("https://media.geeksforgeeks.org/wp-content/cdn-uploads/20220804114400/Design-Components-For-Front-End-Developers.jpg");
+   background-size: cover;
+   background-repeat: no-repeat;
+}
+
+.container1{
+display: inline-block;
+margin-bottom: 10px;
+}  

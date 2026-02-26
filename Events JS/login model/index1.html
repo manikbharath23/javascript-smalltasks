@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        nav
+        {
+display: flex;
+justify-content: center;
+border: 2px solid;
+        }
+    nav ul{
+        display: flex;
+        gap: 10px;
+          list-style:none;
+    }
+        nav ul li{
+         display: flex;
+         align-items: center;
+                
+         justify-content: space-evenly;
+       
+
+    }
+    </style>
+
+     <style>
+        #loginmodal{
+              background-color: black;
+            color: white;
+            border: 2px solid;
+            width: 10vw;
+            height: 100vh;
+            position:fixed;
+            right: 0px;
+            top: 0px;
+           padding: 60px;
+           box-shadow: -10px 0px 2px ;
+        }
+        #loginmodal form{
+            color: white;
+            display:flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+       
+        } 
+    form button{
+    width:180px;
+background-color: blue;
+height: 30px;
+color: white; 
+     border-radius: 10px;   
+}
+form span{
+    font-size: 40px;
+
+}
+
+    </style>
+
+    <button id="btn1">click</button>
+    <div id="loginmodal">
+       <form action="">
+        <span>&times;</span>
+        <h1>login</h1>
+         <input type="text" name="" id="" placeholder="username">
+        <br>
+        <input type="password" name="" id="" placeholder="password">
+    <button>login</button>
+       </form></div>
+       
+    <nav>
+    <ul>
+        <li>home</li>
+        <li>about</li>
+        <li>contact</li>
+        <li>advance</li>
+        <li>
+            <button id="btn4">click</button>
+        </li>
+    </ul>
+</nav>
+    <div id="div2">
+        <img src="https://images.pexels.com/photos/93820/pexels-photo-93820.jpeg?cs=srgb&dl=pexels-weekendplayer-93820.jpg&fm=jpg" alt="" width="600px" height="600px">
+        <img src="https://www.naturephotographie.com/wp-content/uploads/2018/11/www.naturephotographie.com-garden-of-nature.jpg" alt="" width="600px" height="600px">
+    </div>
+    <script src="./index2.js"></script>
+</body>
+</html>

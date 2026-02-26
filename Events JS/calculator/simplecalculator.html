@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .cal{
+            border: 2px solid;
+            margin-left: 45vw;
+            margin-right: 40vw;
+            padding: 20px;
+            background-color: gray;
+            border-radius: 20px;
+        }
+        .cal button{
+            border: 2px solid;
+            background-color: black;
+            color: white;
+              padding: 20px;
+                          border-radius: 20px;
+        }
+        
+        #display{
+        border: 2px solid;
+        width: 11vw;
+        }
+    </style>
+    <div class="cal">
+    <h1 >calculator</h1>
+    <input type="text" name="" id="display" >
+    <br>
+    <br>
+    <button onclick="calculator('1') || calculator('1')">1</button>
+    <button onclick="calculator('2')">2</button>
+    <button onclick="calculator('3')">3</button>
+    <button onclick="calculator('+')">+</button>
+    <br>
+    <button onclick="calculator('4')">4</button>
+    <button onclick="calculator('5')">5</button>
+    <button onclick="calculator('6')">6</button>
+    <button onclick="calculator('-')">-</button>
+    <br>
+    <button onclick="calculator('7')">7</button>
+    <button onclick="calculator('8')">8</button>
+    <button onclick="calculator('9')">9</button>
+    <button onclick="calculator('*')">*</button>
+    <br>
+    <button onclick="calculator('/')">/</button>
+    <button onclick="calculator('0')">0</button>
+    <button onclick="cleardisplay('C')">C</button>
+    <button onclick="display1('=') || display2('=')">=</button>
+    <script src="./simplecalculator.js"></script>
+    </div>
+</body>
+</html>

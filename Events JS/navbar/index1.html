@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        nav
+        {
+display: flex;
+justify-content: center;
+border: 2px solid;
+        }
+    nav ul{
+        display: flex;
+        gap: 10px;
+          list-style:none;
+    }
+        nav ul li{
+         display: flex;
+         align-items: center;
+                
+         justify-content: space-evenly;
+
+
+    }
+    li :hover{
+        background-color: rgb(0, 0, 0);
+        color: aliceblue;
+    }
+    </style>
+    <nav>
+    <ul>
+        <li><a href="">home</a></li>
+        <li><a href="">about</a></li>
+        <li><a href="">
+            <details><summary>contact</summary>
+            <h1>h1</h1>
+            <h1>h2</h1>
+            <h1>h3</h1></details>
+        </a></li>
+        <li><a href="">advance</a></li>
+        <!-- <li>about</li>
+        <li>contact</li>
+        <li>advance</li> -->
+        <li>
+            <button id="btn1">click</button>
+        </li>
+    </ul>
+</nav>
+    
+    <script src="./index2.js"></script>
+</body>
+</html>

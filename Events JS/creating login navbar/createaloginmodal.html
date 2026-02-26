@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        #loginmodal{
+            border: 2px solid;
+            width: 10vw;
+            height: 100vh;
+            position:fixed;
+            right: 0px;
+            top: 0px;
+           padding: 60px;
+           box-shadow: -10px 0px 2px ;
+        }
+        #loginmodal form{
+            
+            display:flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+       
+        } 
+    form button{
+    width:180px;
+background-color: blue;
+height: 30px;
+color: white; 
+     border-radius: 10px;   
+}
+form span{
+    font-size: 40px;
+
+}
+
+    </style>
+
+    <button id="btn1">click</button>
+    <div id="loginmodal">
+       <form action="">
+        <span>&times;</span>
+        <h1>login</h1>
+         <input type="text" name="" id="" placeholder="username">
+        <br>
+        <input type="password" name="" id="" placeholder="password">
+    <button>login</button>
+       </form></div>
+    <script src="./createloginmodal.js"></script>
+</body>
+</html>
